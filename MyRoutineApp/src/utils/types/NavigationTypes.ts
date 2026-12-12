@@ -10,9 +10,10 @@ export type TabsParamList = {
 export type RootStackParamList ={
     LoginScreen: undefined;
     RegisterScreen: undefined; 
-    WorkoutDetailScreen: undefined;
+    WorkoutDetailScreen: {id: string};
     NewWorkoutScreen:undefined;
     MainTabs: NavigatorScreenParams<TabsParamList>;
+    EditWorkoutScreen: { id: string };
 }
 
 //1. Implementacion de CompositeScreenProps: funcion que unifica <propiedades de pantalla> 
