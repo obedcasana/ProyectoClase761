@@ -27,7 +27,12 @@ export const translations = {
     noExercises: "This workout has no exercises recorded.",
     sets: "sets",
     reps: "reps",
-    
+    deleteConfirmTitle: "Delete workout",
+    deleteConfirmMessage: "Are you sure you want to delete \"%{title}\"?",
+    deleteConfirmAction: "Delete",
+    deleteErrorTitle: "Delete error",
+    deleteErrorMessage: "Could not delete the workout.",
+cancel: "Cancel",
   },
   es: {
     home: "Inicio",
@@ -57,6 +62,12 @@ export const translations = {
     noExercises: "Este entrenamiento no tiene ejercicios registrados.",
     sets: "series",
     reps: "repeticiones",
+    deleteConfirmTitle: "Eliminar entrenamiento",
+    deleteConfirmMessage: "¿Seguro que deseas eliminar \"%{title}\"?",
+    deleteConfirmAction: "Eliminar",
+    deleteErrorTitle: "Error al eliminar",
+    deleteErrorMessage: "No se pudo eliminar el entrenamiento.",
+    cancel: "Cancelar",
   },
   fr: {
     home: "Accueil",
